@@ -1,0 +1,160 @@
+{
+  "capturedOn": "2026-11-17",
+  "command": "pnpm docs:screenshots",
+  "source": "Production static build; synthetic demo backup plus a newly configured Yams match. PWA readiness uses two real compiled-worker fixture versions on localhost.",
+  "images": [
+    {
+      "file": "home-desktop.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1100
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "games-desktop.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1100
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "players-desktop.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1100
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "teams-desktop.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1100
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "match-setup-mobile.png",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "favorite-setup-mobile.png",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "yams-desktop.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1100
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "petanque-mobile.png",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "darts-desktop.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1100
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "table-mode-desktop.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1100
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "skull-king-mobile.png",
+      "viewport": {
+        "width": 390,
+        "height": 1100
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "flip7-mobile.png",
+      "viewport": {
+        "width": 390,
+        "height": 1100
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "six-nimmt-desktop.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1100
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "times-up-mobile.png",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "farkle-desktop.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1100
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "json-backup.png",
+      "viewport": {
+        "width": 1200,
+        "height": 1000
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "pwa-update-mobile.png",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    }
+  ]
+}
