@@ -2,6 +2,10 @@
 
 The November 17, 2026 follow-up targets repeated work introduced by setup presets and live previews. It preserves scoring validation, immutable snapshots, schema 7 / backup 2, offline behavior and the existing browser scenarios.
 
+## Long matches
+
+`pnpm bench:storage` also measures five successive X01 submissions after 10, 100, 500 and 995 events in a disposable database. It warms the journal first and checks the resulting event count with a complete rebuild. Timings include the IndexedDB transaction and exclude UI rendering.
+
 ## Application changes
 
 - **Live previews:** `createScorePreview` prepares the trusted engine and validated configuration once for a mounted immutable match. Each evaluation receives the current state and command; validation, decide/evolve, Pétanque checks and state immutability remain intact. The one-shot `previewScore` API remains available. No global cache or cached score state is introduced.

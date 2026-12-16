@@ -1,13 +1,67 @@
 {
-  "capturedOn": "2026-11-17",
+  "capturedOn": "2026-12-16",
   "command": "pnpm docs:screenshots",
-  "source": "Production static build; synthetic demo backup plus a newly configured Yams match. PWA readiness uses two real compiled-worker fixture versions on localhost.",
+  "source": "Production static build with a two-player walkthrough, synthetic demo backup and new Yams match. PWA readiness uses two real compiled-worker fixture versions on localhost.",
   "images": [
+    {
+      "file": "first-player.png",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "first-setup.png",
+      "viewport": {
+        "width": 390,
+        "height": 1450
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "first-score.png",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "first-total.png",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "first-resume.png",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
     {
       "file": "home-desktop.png",
       "viewport": {
         "width": 1440,
         "height": 1100
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "home-dark-mobile.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
       },
       "locale": "en-US",
       "syntheticData": true
@@ -94,10 +148,28 @@
       "syntheticData": true
     },
     {
+      "file": "darts-tablet.png",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
+      "file": "darts-mobile.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "locale": "en-US",
+      "syntheticData": true
+    },
+    {
       "file": "skull-king-mobile.png",
       "viewport": {
         "width": 390,
-        "height": 1100
+        "height": 1660
       },
       "locale": "en-US",
       "syntheticData": true
@@ -124,7 +196,7 @@
       "file": "times-up-mobile.png",
       "viewport": {
         "width": 390,
-        "height": 1000
+        "height": 1350
       },
       "locale": "en-US",
       "syntheticData": true
@@ -133,7 +205,7 @@
       "file": "farkle-desktop.png",
       "viewport": {
         "width": 1440,
-        "height": 1100
+        "height": 1900
       },
       "locale": "en-US",
       "syntheticData": true

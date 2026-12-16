@@ -35,11 +35,11 @@ A match keeps copies of its original rules, settings and participants. Editing a
 
 ## Formats and limits for developers
 
-The current database schema is **7** and the export format is **2**. Exports contain 13 source tables. Calculated projections are omitted and rebuilt during restore.
+The current database schema is **7**. Files without photos use format **2**. Format **3** stores a single top-level `images` array of data URLs. Each `avatarImage` in the players table or a match roster holds a zero-based index into that array. Restore checks the references and bounds expanded photo data at 128 MiB before writing. Built-in game versions with identical content can have different installation timestamps. A merge keeps the local publication date and preserves saved match snapshots. Exports contain 13 source tables. Calculated projections are omitted and rebuilt during restore.
 
 | Limit | Current value |
 | --- | ---: |
-| Journal events per match | 1,000 |
+| Journal events per match | 10,000 plus two slots for pause and cancellation |
 | JSON backup size | 20 MiB |
 | Records per exported table | 50,000 |
 

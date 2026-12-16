@@ -16,7 +16,7 @@ The suites use synthetic data in isolated databases and browser contexts. They d
 
 A match saves its own rules and roster. All score changes go through validated commands and one database transaction. Corrections retain the original history. Imported cached totals are recalculated rather than trusted.
 
-All game controls are included in the offline cache, including controls loaded on demand. An update is offered only after its files have downloaded successfully; detection alone does not interrupt a game. Details are in [Architecture](https://github.com/kinouzero/scoretrackrr/wiki/Developer-Architecture) and [Storage](https://github.com/kinouzero/scoretrackrr/wiki/Backups).
+All game controls are included in the offline cache, including controls loaded on demand. An update is offered only after its files have downloaded successfully; detection alone does not interrupt a game. Details are in [Architecture](https://github.com/kinouzero/scoretrackrr/wiki/Developer-Architecture) and [Storage](https://github.com/kinouzero/scoretrackrr/wiki/Developer-Storage).
 
 ## Remaining limits
 
@@ -32,8 +32,8 @@ The app loads only the selected game control when entering a match, while retain
 
 ## Reporting a problem
 
-Use [GitHub issues](https://github.com/kinouzero/scoretrackrr/issues) for ordinary bugs. Include the game, chosen settings, browser/device and steps to reproduce. Use synthetic examples or redact personal details; a JSON backup may contain names, emails and cached photos. See [Security and privacy](https://github.com/kinouzero/scoretrackrr/wiki/Privacy) before sharing files.
+Use [GitHub issues](https://github.com/kinouzero/scoretrackrr/issues) for ordinary bugs. Include the game, chosen settings, browser/device and steps to reproduce. Use synthetic examples or redact personal details; a JSON backup may contain names, emails and cached photos. See [Privacy](https://github.com/kinouzero/scoretrackrr/wiki/Privacy) before sharing files.
 
-## Current dependency advisory
+## Dependency checks
 
-On November 18, 2026, the full development dependency audit reports one high-severity [picomatch ReDoS advisory](https://github.com/advisories/GHSA-fc5q-39xc-vjpf). The latest published version is 4.0.7 and the reviewed advisory lists no patched version. Build/test tooling consumes fixed repository glob patterns; no server endpoint accepts user-supplied globs. The production-only dependency audit reports no known vulnerabilities, and the final static Nginx image contains no Node toolchain or node_modules. This is tracked for an upstream fix rather than suppressed or described as resolved.
+Run `pnpm audit` for the full dependency tree and `pnpm audit --prod` for runtime dependencies. Record the date, affected versions and scope when reporting an advisory. Check the current lockfile before acting on an older report.

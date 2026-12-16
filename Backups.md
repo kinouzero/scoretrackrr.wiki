@@ -1,39 +1,35 @@
-# Save and restore your data
+# Keep a copy of your games
 
-Your players, teams and matches are kept on the device and browser you use. There is no account or automatic cloud copy. Keep a backup if you want to preserve them.
+**Before changing phones, browsers or website addresses, make a backup on the old device.** Do this while you can still see your games. There is no account to sign back into.
 
-## Make a backup
+## Save a copy
 
-1. Open **Settings**.
-2. Choose **Export JSON**.
-3. Save the downloaded file somewhere outside the browser, such as your files folder or a location you back up.
+1. Open **Settings** and find **JSON backup**.
+2. Tap **Export JSON**. JSON is the file format. You don't need to open or edit it.
+3. Find the downloaded file ending in `.json` in **Downloads** or **Files**. Save a copy somewhere you can reach if you lose this device.
 
-The JSON file includes saved players, teams, match settings and score histories. It may contain names, optional email addresses and cached profile pictures. Share it carefully.
+![The JSON backup section with Export JSON and Import JSON](https://raw.githubusercontent.com/wiki/kinouzero/scoretrackrr/images/json-backup.png)
 
-![Backup and restore controls](https://raw.githubusercontent.com/wiki/kinouzero/scoretrackrr/images/json-backup.png)
+The file includes players, teams, saved matches, match settings and score history. It can contain email addresses and photos. Keep it private. Scoretrackrr doesn't encrypt it.
 
-## Restore a backup
+## Move to another phone
 
-1. Open Scoretrackrr in the destination browser.
-2. Open **Settings → Import JSON**.
-3. Select a compatible backup file and wait for the result.
-4. Check your players and matches after the import.
+1. Install or update Scoretrackrr on the new phone. Open the icon or browser you plan to use.
+2. Transfer the backup file using a method you trust.
+3. In **Settings → JSON backup**, tap **Import JSON** and choose the file.
+4. Wait for confirmation. Open **Players** and **Matches** and check a recent score before removing anything from the old phone.
 
-Import adds missing data and accepts identical records without duplicating them. If a saved record conflicts with a different version already on the destination, the app refuses it rather than overwriting it silently. A rejected import leaves your existing data in place.
+You now have two independent copies. A later score on one phone won't appear on the other. Continue the game on one of them.
 
-Do not edit score totals in the backup by hand. The app checks the recorded match history when restoring it.
+## If something goes wrong
 
-## What does not transfer
+| What you see | What to do |
+| --- | --- |
+| The export is too large | Choose **Export without photos** if offered. Scores and names stay in the file. The original photos stay on this device. |
+| The same file was imported twice | Identical records are skipped. Check **Matches** before trying again. |
+| The app reports a conflict | Keep both copies. Make a separate backup of the destination. Importing won't merge two different histories of the same match. |
+| The file is refused | Update the receiving app and try the original, unedited file. A rejected import leaves existing data in place. Each file is limited to 20 MiB and 50,000 records of each type. |
 
-Language, device identity, favorite setups, display preferences and unfinished input remain local preferences. A backup is not live synchronization: changes made later on another device do not appear automatically.
+Language, display preferences, favorite setups and unfinished entries stay on the original device. Record the last score before exporting. Back up again after any match you want to keep.
 
-## When to back up
-
-- Before clearing browser or website data.
-- Before uninstalling or changing browsers.
-- Before moving to a different website address.
-- After games you want to keep.
-
-App updates preserve saved data, but the browser or operating system can clear its own storage. Using another hostname, port or browser profile can also open a separate set of records.
-
-The current import limit is **20 MiB per file**. There is no CSV export, individual-match export or separate game-import feature. A complete JSON backup is the supported way to move saved application data.
+[Missing games](https://github.com/kinouzero/scoretrackrr/wiki/Features-and-Limits#my-games-have-disappeared) · [Privacy](https://github.com/kinouzero/scoretrackrr/wiki/Privacy)

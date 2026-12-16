@@ -1,16 +1,24 @@
 # Pétanque
 
-Choose individual players or reusable teams. Set the target to **11 or 13** and choose **2 or 3 boules per player**. More than two sides and unequal rosters are supported as agreed free-play formats, rather than official competition formats.
+[Follow a first end with pictures](https://github.com/kinouzero/scoretrackrr/wiki/First-Match) or choose individual players or saved teams. Set the target to **11 or 13** and choose **2 or 3 boules per player**. More than two sides and unequal rosters are supported as agreed free-play formats, rather than official competition formats.
 
 ## Enter an end
 
-Choose the scoring side and its points. The maximum is that side's available boules: number of players × boules per player. For example, two players with three boules each can score 1–6 points in an end.
+An end is one round of throws. Count how many of the winning side's boules are closer to the jack than the nearest opposing boule.
 
-A **void end** adds no points and retains the previous starting side. Otherwise, the side that most recently scored is shown as throwing next. Individual throwing order within a team is left to the players.
+1. Select **End points** and choose the player or team under **Who scores?**
+2. Tap the points won this end. For example, if the two closest boules belong to Sam and the third belongs to Alice, give Sam **+ 2 points**.
+3. Tap **Record end** once and check the new total.
+
+![Pétanque scoring screen on a phone](https://raw.githubusercontent.com/wiki/kinouzero/scoretrackrr/images/petanque-mobile.png)
+
+Each side can score at most as many points as it has boules. Two players with three boules each can score up to six.
+
+Select **Void end** when nobody scores. A void end adds no points and retains the previous starting side. Otherwise, the side that most recently scored is shown as throwing next. Individual throwing order within a team is left to the players.
 
 ## Dead jack
 
-With exactly two sides, choose **Dead jack** and enter the remaining-boule counts:
+If the jack goes out of play and there are two sides, choose **Dead jack**. Enter how many boules each side still has to throw.
 
 | Remaining boules | Result |
 | --- | --- |

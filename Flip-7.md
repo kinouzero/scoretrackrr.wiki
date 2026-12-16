@@ -4,15 +4,17 @@ Use physical cards with 3–16 individual players. Scoretrackrr records the fina
 
 ## Enter a hand
 
-Select the retained number cards, additive modifiers and ×2 if present. Number selection is limited to seven distinct cards, including zero. To record a bust, choose **Bust** directly; no card details are required and the hand scores zero.
+**Drew a duplicate with no protection?** Tap **Bust · 0 points**. Skip the cards for that player.
 
-The score is:
+Otherwise, follow these steps.
 
-```text
-(number-card sum × multiplier) + additive modifiers + Flip 7 bonus
-```
+1. Select the number cards still in the hand. A 0 counts as a card. You can select up to seven different numbers.
+2. Add any bonus cards and ×2. The app doubles the numbers first, then adds bonuses. A hand with only modifiers is allowed.
+3. With seven numbers, look for the automatic **+15**. Tap **Record hand** once the total looks right.
 
-The Flip 7 bonus is **15 points for seven distinct number cards**. It appears automatically at seven selections and is not doubled. Removing a number removes the bonus. A modifier-only hand is allowed.
+**Example** — Cards 1 through 7 add up to 28. With the bonus the hand scores **43**. With ×2 it would score **71** because the bonus stays at 15.
+
+![Seven numbers selected, with the Flip 7 bonus included in the score](https://raw.githubusercontent.com/wiki/kinouzero/scoretrackrr/images/flip7-mobile.png)
 
 ## End of a round
 

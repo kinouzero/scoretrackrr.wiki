@@ -4,14 +4,20 @@ Play with **3–8 individual players** using physical cards. Setup offers classi
 
 ## Bids and results
 
-1. Enter every player's bid, including zero, and confirm the group before recording results.
-2. Use each player's −/+ counter to enter tricks won.
-3. Open that player's green bonus panel to enter captured-card bonuses. Opening another panel closes the previous one without clearing its pending values.
-4. Save results and start the next round when ready.
+1. Before playing, enter everyone's prediction for the number of tricks they will win. Include zero. Tap **Save all bids**.
+2. After playing, use **−** and **+** under **Tricks won** for each player. A trick is one set of cards played around the table.
+3. Open the green bonus button for the player who captured special cards. Opening another player's panel keeps the first player's choices.
+4. Tap **Record result**. Once all results are in, tap **Next round**.
 
-The hand grows from 1 to 10 cards over ten rounds; the selected deck determines the cap (eight cards with eight players and the base deck; up to ten with expansion cards). Trick counters share the round's available tricks, and bonus counters cannot exceed the remaining enabled-card inventory.
+![An open bonus panel with the counters for this player's captures](https://raw.githubusercontent.com/wiki/kinouzero/scoretrackrr/images/skull-king-mobile.png)
 
-## Scoring
+**Why is + unavailable?** Check the tricks and cards already assigned to other players. If a counter is missing, check which cards were enabled in setup.
+
+Start with one card each and add a card each round for ten rounds. With eight players and the base deck, stop increasing at eight cards each. The expansion allows up to ten.
+
+## Classic scoring
+
+If you bid two tricks and win both, you earn **40** before bonuses. Win just one and you lose **10**.
 
 | Result | Points |
 | --- | ---: |
@@ -42,4 +48,4 @@ With the 2025 expansion, the bonus panel adds counters for captured 7s (−5 eac
 
 After ten rounds, the highest score wins. Tied leaders play extra rounds at the final hand size. Undo allows mistaken inputs to be entered again; later results are not silently discarded when a correction would make them invalid.
 
-Players judge card order and capture legality during play. References: [publisher's rules page](https://www.grandpabecksgames.com/pages/skull-king) , [2025 expansion](https://www.grandpabecksgames.com/pages/skull-king-expansion) and [official Rascal scoring sheet](https://cdn.shopify.com/s/files/1/0565/3230/4053/files/Skull_King_Rascal_Scoring.pdf?v=1784153921).
+Players judge card order and capture legality during play. References: [publisher's rules page](https://www.grandpabecksgames.com/pages/skull-king), [2025 expansion](https://www.grandpabecksgames.com/pages/skull-king-expansion) and [official Rascal scoring sheet](https://cdn.shopify.com/s/files/1/0565/3230/4053/files/Skull_King_Rascal_Scoring.pdf?v=1784153921).

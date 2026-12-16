@@ -1,51 +1,42 @@
-# Install and update Scoretrackrr
+# Put Scoretrackrr on your phone
 
-Before installing the PWA, the website must be reachable over HTTPS from your phone. If the site is not hosted yet, start with [website installation](https://github.com/kinouzero/scoretrackrr/wiki/Hosting). If someone hosts it for you, use the HTTPS address they provide.
+Open the website address you were given. It should begin with **https://**. You can play in the browser or add an icon to your Home Screen. If you have no website address yet, ask your group or [set up the website](https://github.com/kinouzero/scoretrackrr/wiki/Hosting).
 
-## Install on iPhone or iPad
+**Already have saved games?** [Export a backup](https://github.com/kinouzero/scoretrackrr/wiki/Backups) before changing browsers or switching to an installed copy. If the new icon opens an empty list, keep the old copy until you've checked the new one.
 
-1. Open the Scoretrackrr website in **Safari** while connected to the internet.
-2. Wait for the app to finish loading.
-3. Open **Share**, then choose **Add to Home Screen**.
-4. Confirm the name and add the icon.
-5. Open Scoretrackrr from the new icon.
+## iPhone or iPad
 
-## Install on Android
+1. Open the Scoretrackrr site in **Safari** while online.
+2. Tap **Share**. Look for the square with an arrow pointing up.
+3. Scroll to **Add to Home Screen**, then tap **Add**.
+4. Open the new icon while still online. Wait until you can open **Games**.
 
-1. Open the Scoretrackrr website in a browser that supports installation, such as Chrome.
-2. Wait for the app to finish loading.
-3. Tap **Install app** in the Scoretrackrr header, then confirm in the browser prompt. If the button is unavailable, use **Install app** or **Add to Home screen** in the browser menu.
-4. Open the new icon.
+## Android
 
-Menu wording can vary by browser and device. The app needs a secure HTTPS address for installation. A plain HTTP address on another computer's local network may open as a page without providing full offline-app behavior.
+1. Open the site in **Chrome** while online.
+2. Tap **Install app** at the top of Scoretrackrr and confirm.
+3. If the button is missing, open Chrome's three-dot menu. Look for **Install app** or **Add to Home screen**. The wording varies by phone.
+4. Open the new icon and check that **Games** loads.
 
-## Play without a connection
+[See Home on a phone](https://raw.githubusercontent.com/wiki/kinouzero/scoretrackrr/images/home-dark-mobile.png) · [Start your first match](https://github.com/kinouzero/scoretrackrr/wiki/First-Match)
 
-Before taking the app somewhere offline, open it once while connected. Then try opening **Games**, **Settings** and a saved match in airplane mode.
+## Test it before leaving home
 
-Scoring, players, teams, match history and JSON backups work offline after the files have downloaded. Gravatar refreshes, release checks and publisher rule links still need a connection.
+Open **Games** and **Settings** once while connected. Close the app, switch on airplane mode and open it again from the same icon. If the game list appears, you can keep score offline. Turn airplane mode off after the test.
+
+If the app doesn't reopen, reconnect, wait for the first download to finish and try again. A GranBoard relay needs local Wi-Fi even when you can enter scores by hand offline.
 
 ## Install an update
 
-When new files are ready, Scoretrackrr shows an update notice. Choose **Later** if you want to keep playing.
+If you're playing, tap **Later**. When you're ready, follow these steps.
 
-To install it:
+1. Save your last score. Pause or finish the match and wait for any backup to finish.
+2. Close other Scoretrackrr tabs and windows. Keep the one you're using open.
+3. Open **Settings → App updates**. Tap **Check PWA updates** to check the website for a new copy. PWA means the website can run like an installed app.
+4. When **Install and reload** appears, tap it once. After the page reloads, check **Matches**.
 
-1. Save unfinished input and pause or finish your running game.
-2. Let any backup import/export finish.
-3. Close other Scoretrackrr tabs and windows.
-4. Open **Settings → App updates** and choose **Install and reload**.
+![The App updates panel with Install and reload available](https://raw.githubusercontent.com/wiki/kinouzero/scoretrackrr/images/pwa-update-mobile.png)
 
-Saved matches, players and teams remain on the device. Downloading an update needs a connection; an update already downloaded can be installed offline. Checking a GitHub release in **About** is informational and does not install the app.
+Updates keep your saved data. You need a connection to download an update. Once downloaded, it can install offline.
 
-![Update ready to install](https://raw.githubusercontent.com/wiki/kinouzero/scoretrackrr/images/pwa-update-mobile.png)
-
-## If installation or updates do not work
-
-- Check that the website address begins with `https://` and that the browser accepts its certificate.
-- Reopen the app online and allow the download to finish.
-- Close other tabs using Scoretrackrr, then check again in Settings.
-- An older version without the update screen may need all app windows closed and reopened once.
-- Export a [backup](https://github.com/kinouzero/scoretrackrr/wiki/Backups) before clearing browser data or reinstalling. Those actions can remove local games.
-
-Installation, background behavior and browser storage limits depend on the actual phone and browser. The app does not guarantee sound or continuous activity while the screen is locked.
+**Still seeing the old version?** Reopen the app online. The GitHub check in **About** only tells you about releases. Whoever runs your website must [update it](https://github.com/kinouzero/scoretrackrr/wiki/Hosting#update-the-hosted-site) before your phone can download the change. Make a [backup](https://github.com/kinouzero/scoretrackrr/wiki/Backups) before reinstalling or clearing website data.

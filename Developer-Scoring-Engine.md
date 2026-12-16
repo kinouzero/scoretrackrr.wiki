@@ -76,7 +76,9 @@ Corrections append a new history record and change the effective input at the or
 
 A correction can reopen a finished match if it removes the winning result. It can also be refused: changing an early action may make a later recorded turn impossible. In that case, undo the dependent later actions first. The app never silently drops them.
 
-A match supports up to 1,000 journal events, including lifecycle and correction records. This bounds replay work. See [storage limits](https://github.com/kinouzero/scoretrackrr/wiki/Backups) for backup limits.
+A match supports 10,000 journal events, including lifecycle changes and corrections. At capacity, a running match can still be paused or canceled. A paused match at capacity can be canceled, but further play requires a new match.
+
+During full replay, corrections reuse the last state checkpoint at or before the affected command. Checkpoints are spaced 32 score slots apart. Replaying the suffix refreshes all subsequent checkpoints. See [storage limits](https://github.com/kinouzero/scoretrackrr/wiki/Backups) for backup limits.
 
 ## Changing a rule safely
 

@@ -2,6 +2,16 @@
 
 Use five physical dice. Each player fills thirteen categories, one per turn. The active player's column is highlighted; other columns are locked.
 
+## Enter a turn
+
+1. Find the highlighted name. Only that player's column is open.
+2. Tap an empty box and enter its score, or choose **Calculate from dice** and enter the five faces.
+3. Check and save. The next column unlocks. A **0** uses up that box for the rest of the game.
+
+For example, with 4, 4, 4, 2 and 6, choose the fours box to score **12**.
+
+![Yams score grid showing whose column is available](https://raw.githubusercontent.com/wiki/kinouzero/scoretrackrr/images/yams-desktop.png)
+
 ## Choose settings before play
 
 | Setting | Choices |
@@ -12,15 +22,9 @@ Use five physical dice. Each player fills thirteen categories, one per turn. The
 | Additional Yams | 100-point bonuses; on by default |
 | Joker | Placement rules for later five-of-a-kind results; on by default |
 
-The selected rules stay with the match. Old saved games retain their original scoring, including historical free-order grids.
-
-## Enter a turn
-
-Select a category in the active column. Enter a permitted score manually or use assisted entry with the five dice. A zero scratches the box and still consumes the turn. After saving, the next player becomes active.
-
-For another five of a kind, enter the five matching dice or use **Another Yams** and select the face. The preview shows any extra bonus separately.
-
 ## Additional Yams and Joker
+
+For another five of a kind, enter the five matching dice or choose **Another Yams** and select the face. The preview shows any extra bonus separately.
 
 The 100-point extra bonus requires the original Yams box to contain 50. A scratched Yams box does not earn that bonus.
 
@@ -28,7 +32,7 @@ With Joker enabled, a later five of a kind after the Yams box is filled must use
 
 ## Correct the grid and finish
 
-**Correct the grid** enables filled cells and temporarily disables new entries. Corrections do not consume a turn. Removing a winning result can reopen play; a change that would invalidate later turns or placements is refused.
+**Correct the grid** enables filled cells and temporarily disables new entries. Save the correction and tap **Back to play**. Corrections do not consume a turn. Removing a winning result can reopen play; a change that would invalidate later turns or placements is refused.
 
 The match ends when every player has thirteen entries. Highest total wins, with shared winners on equal totals. A rematch retains the settings and starts with a losing player.
 
